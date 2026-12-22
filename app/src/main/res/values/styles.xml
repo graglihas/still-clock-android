@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Still Clock</string>
+    <style name="Theme.StillClock" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#141715</item>
+        <item name="android:colorAccent">#A9D2B6</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
+
